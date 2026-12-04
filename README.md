@@ -56,8 +56,8 @@
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bonaquegar-sudo&show_icons=true&hide_border=true&theme=github_dark&title_color=5CBFA9&icon_color=5CBFA9&ring_color=5CBFA9&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bonaquegar-sudo&show_icons=true&hide_border=true&title_color=5CBFA9&icon_color=5CBFA9&ring_color=5CBFA9&include_all_commits=true" alt="GitHub stats and rank" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <img height="170" src="assets/stats-light.svg" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=bonaquegar-sudo&hide_border=true&theme=github-dark-blue&background=111213&ring=5CBFA9&fire=5CBFA9&currStreakLabel=5CBFA9" />
@@ -65,8 +65,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=bonaquegar-sudo&hide_border=true&bg_color=111213&color=8b949e&line=5CBFA9&point=e6edf3&area=true&area_color=5CBFA9" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bonaquegar-sudo&hide_border=true&bg_color=ffffff&color=57606a&line=0E5A4F&point=1f2328&area=true&area_color=5CBFA9" alt="Contribution activity" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
+  <img width="100%" src="assets/activity-light.svg" alt="Contribution activity" />
 </picture>
 </div>
 
