@@ -37,7 +37,7 @@
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,nodejs,postgres,supabase,tailwind,astro,fastapi,flask,vercel&theme=dark" alt="Python, TypeScript, React, Next.js, Node.js, PostgreSQL, Supabase, Tailwind CSS, Astro, FastAPI, Flask, Vercel" />
+<img src="https://skillicons.dev/icons?i=py,ts,rust,react,nextjs,nodejs,postgres,supabase,tailwind,astro,fastapi,flask,tauri,vercel&theme=dark" alt="Python, TypeScript, Rust, React, Next.js, Node.js, PostgreSQL, Supabase, Tailwind CSS, Astro, FastAPI, Flask, Tauri, Vercel" />
 
 <img src="https://skillicons.dev/icons?i=linux,debian,windows,bash,docker,git,github&theme=dark" alt="Linux, Debian, Windows, Bash, Docker, Git, GitHub" />
 
@@ -47,6 +47,8 @@
 
 | | |
 |---|---|
+| **[Claude Studio](https://github.com/bonaquegar-sudo/Claude-Studio)** | A music production app (DAW) in Rust that Claude Code drives over MCP: it programs drums, writes chords, arranges, mixes and exports while you watch.<br/><sub>Un DAW en Rust que Claude Code maneja por MCP: programa la batería, escribe acordes, arregla, mezcla y exporta mientras lo ves en directo.</sub> |
+| **[Armario Digital](https://github.com/bonaquegar-sudo/ARMARIO-DIGITAL-IA)** | A digital wardrobe for Windows and iPad: AI turns a photo into a catalog shot, tags it, and a stylist suggests outfits based on the weather. All data stays on the device.<br/><sub>Armario digital para Windows e iPad: la IA convierte una foto en una de catálogo, la etiqueta y un estilista propone outfits según el tiempo. Los datos no salen del dispositivo.</sub> |
 | **[Breensivo](https://breensivo.app)** | Management app for freelancers with an AI agent at its core, built with a team of agents.<br/><sub>App de gestión para autónomos con un agente de IA en el centro, hecha con un equipo de agentes.</sub> |
 | **[Coven](https://github.com/bonaquegar-sudo/coven)** | Security analysis by agents that talk to each other in a Slack-style chat.<br/><sub>Análisis de seguridad con agentes que hablan entre ellos en un chat tipo Slack.</sub> |
 | **[Packet analyzer](https://github.com/bonaquegar-sudo/Analizador-de-paquetes-en-Python)** | Network capture with Scapy and Tkinter, with AI summaries of traffic.<br/><sub>Captura de red con Scapy y Tkinter, con resúmenes del tráfico hechos por IA.</sub> |
