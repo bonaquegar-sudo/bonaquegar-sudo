@@ -58,8 +58,8 @@
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark-202612081425.svg" />
-  <img height="170" src="assets/cards/stats-light-202612081425.svg" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark-202612091642.svg" />
+  <img height="170" src="assets/cards/stats-light-202612091642.svg" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=bonaquegar-sudo&hide_border=true&theme=github-dark-blue&background=111213&ring=5CBFA9&fire=5CBFA9&currStreakLabel=5CBFA9" />
@@ -67,8 +67,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/activity-dark-202612081425.svg" />
-  <img width="100%" src="assets/cards/activity-light-202612081425.svg" alt="Contribution activity" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/activity-dark-202612091642.svg" />
+  <img width="100%" src="assets/cards/activity-light-202612091642.svg" alt="Contribution activity" />
 </picture>
 </div>
 
